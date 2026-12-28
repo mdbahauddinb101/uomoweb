@@ -88,7 +88,7 @@ const Header = () => {
           <div className="flex flex-col lg:flex-row">
             <div className="flex items-center justify-center">
               <Link to="/">
-                <Image src="/public/logo.png" alt="logo" />
+                <Image src="logo.png" alt="logo" />
               </Link>
             </div>
 
