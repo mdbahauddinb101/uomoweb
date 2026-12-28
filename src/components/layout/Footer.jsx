@@ -48,7 +48,7 @@ const Footer = () => {
           <ul className="flex flex-col gap-10 lg:gap-11">
             <li>
               <Link to="/" aria-label="Uomo home">
-                <Image src="/public/logo.png" alt="Logo" />
+                <Image src="logo.png" alt="Logo" />
               </Link>
             </li>
             <li className="mb-17.5 lg:mb-0">
@@ -250,7 +250,7 @@ const Footer = () => {
               Secure payments
             </li>
             <li>
-              <Image src="/src/assets/payment.png" alt="payment" className="mt-10 lg:mt-0" />
+              <Image src="payment.png" alt="payment" className="mt-10 lg:mt-0" />
             </li>
           </ul>
         </div>

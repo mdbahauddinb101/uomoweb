@@ -19,7 +19,7 @@ const ShopBanner = () => {
   return (
   <section className="container relative px-4 sm:px-6 lg:px-0">
     
-        <Image className="block h-36 w-full object-cover object-center sm:h-56 lg:h-80" src="/src/assets/ShopImages/ShopBannerBg.png" alt="ShopBanner" />
+        <Image className="block h-36 w-full object-cover object-center sm:h-56 lg:h-80" src="/ShopImages/ShopBannerBg.png" alt="ShopBanner" />
         <div className="absolute inset-x-4 top-1/2 w-auto -translate-y-1/2 text-center sm:inset-x-6 lg:inset-x-0">
             <h2 className="text-primary text-xl font-bold sm:text-3xl lg:text-4xl">SHOES</h2>
             <ul className="mx-auto mt-3 flex max-w-full flex-wrap justify-center gap-x-3 gap-y-1 px-2 sm:mt-6.5 sm:gap-x-5 sm:gap-y-2 lg:gap-x-7.5">
