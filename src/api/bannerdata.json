@@ -2,17 +2,17 @@
 [
   {
     "id": 1,
-    "image": "banner.png",
+    "image": "/images/banner.png",
     "url": "/"
   },
   {
     "id": 2,
-    "image": "banner.png",
+    "image": "/images/banner.png",
     "url": "/"
   },
   {
     "id": 3,
-    "image": "banner.png",
+    "image": "/images/banner.png",
     "url": "/"
   }
 
