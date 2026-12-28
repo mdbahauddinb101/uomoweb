@@ -92,10 +92,10 @@ const Header = () => {
               </Link>
             </div>
 
-            <ul className="mx-10 hidden grid-cols-6 items-center lg:grid">
+            <ul className="mx-0 hidden items-center justify-center gap-[50px] px-0 lg:flex">
               {navbardata.map((item) => (
                 <li
-                  className="text-primary after:bg-primary relative justify-self-stretch text-center text-sm leading-6 font-medium after:absolute after:bottom-0 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:duration-500 after:content-[''] hover:after:w-[26.05px]"
+                  className="text-primary after:bg-primary relative justify-self-center text-center text-sm leading-6 font-medium after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:duration-500 after:content-[''] hover:after:w-full"
                   key={item.id}
                 >
                   <Link to={item.path}>
@@ -131,7 +131,7 @@ const Header = () => {
                     aria-label="Search products"
                     aria-expanded={searchOpen}
                     aria-controls="header-product-search"
-                    className="h-10 w-full border border-[#e2e2e2] bg-white pr-9 pl-9 text-xs outline-none transition-colors placeholder:text-[#999] focus:border-[#222]"
+                    className="h-10 w-full rounded-full border border-[#e2e2e2] bg-[#f8f8f8] pr-9 pl-9 text-xs outline-none transition-all placeholder:text-[#999] focus:border-[#222] focus:bg-white focus:ring-2 focus:ring-[#222]/10"
                   />
                   {searchQuery && (
                     <button
@@ -151,7 +151,7 @@ const Header = () => {
                   <div
                     id="header-product-search"
                     role="search"
-                    className="absolute top-full right-0 mt-2 w-[min(360px,calc(100vw-32px))] border border-[#e2e2e2] bg-white p-3 shadow-xl"
+                    className="absolute top-full right-0 mt-2 w-[min(360px,calc(100vw-32px))] overflow-hidden rounded-xl border border-[#e2e2e2] bg-white p-2 shadow-xl"
                   >
                     <div className="max-h-80 overflow-y-auto" aria-live="polite">
                       {searchLoading ? (
@@ -166,7 +166,7 @@ const Header = () => {
                                   setSearchOpen(false);
                                   setSearchQuery("");
                                 }}
-                                className="flex items-center gap-3 border-b border-[#f0f0f0] p-2 last:border-b-0 hover:bg-[#f7f7f7]"
+                                className="flex items-center gap-3 rounded-lg border-b border-[#f0f0f0] p-2 last:border-b-0 hover:bg-[#f7f7f7]"
                               >
                                 <img
                                   src={product.thumbnail}
