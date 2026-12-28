@@ -85,17 +85,17 @@ const Header = () => {
     <header className="relative pt-4 pb-4 lg:pt-7.25 lg:pb-7">
       <nav>
         <div className="container">
-          <div className="flex flex-col lg:flex-row">
-            <div className="flex items-center justify-center">
+          <div className="flex flex-col lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-center">
+            <div className="flex shrink-0 items-center justify-center">
               <Link to="/">
                 <Image src="logo.png" alt="logo" />
               </Link>
             </div>
 
-            <ul className="ml-14 hidden gap-10.75 lg:flex">
+            <ul className="mx-10 hidden grid-cols-6 items-center lg:grid">
               {navbardata.map((item) => (
                 <li
-                  className="text-primary after:bg-primary relative text-sm leading-6 font-medium after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:duration-500 after:content-[''] hover:after:w-[26.05px]"
+                  className="text-primary after:bg-primary relative justify-self-stretch text-center text-sm leading-6 font-medium after:absolute after:bottom-0 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:duration-500 after:content-[''] hover:after:w-[26.05px]"
                   key={item.id}
                 >
                   <Link to={item.path}>
